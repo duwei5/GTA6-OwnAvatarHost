@@ -1,5 +1,8 @@
 # GTA6-OwnAvatarHost × VODKA Blackwell Edition
 
+> **P29.1 闪烁专项实机结果（RTX 5060）**：主要蓝白闪点、重叠面闪烁明显改善。采用反向私有深度和12,464对已核实的反向重合面裁剪；保留原121,930三角、26部件与材质。一次181个日志窗口内实际合成6,084帧、相机缺失2次；另一轮271个窗口内合成8,819帧、相机缺失8次。头发细节仍需继续调校，不能称所有闪烁已消除。P27旧图仅作为历史对照，新版P29.1实机原图将在原测试机恢复在线后补录。
+
+
 **Experimental GTA VI (GTA6) high-fidelity external character rendering / character replacement research for VODKA.**
 
 ### 2026-12-23 公开源码和实机记录
