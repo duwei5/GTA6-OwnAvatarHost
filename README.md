@@ -1,4 +1,16 @@
-# OwnAvatarHost × VODKA Blackwell Edition
+# GTA6-OwnAvatarHost × VODKA Blackwell Edition
+
+**Experimental GTA VI (GTA6) high-fidelity external character rendering / character replacement research for VODKA.**
+
+### 2026-12-23 公开源码和实机记录
+
+- [P29.1 公开源码审查快照 ZIP](OwnAvatarHost-P29.1-PUBLIC-SOURCE-REVIEW.zip)（9.35 MB；为去除私有模型配置、商业资产和不可再分发内容的研究源码，非可独立运行的完整构建。）
+- [P27 历史实机录像首30秒截图组](GTA6-P27-actual-gameplay-2026-12-23.jpg)。实际测试画面，并非P29.1/P30截图。
+
+![P27 historical real-game capture](GTA6-P27-actual-gameplay-2026-12-23.jpg)
+
+P29.1 后续已实机显示26部件、121,930三角的完整角色；开启MIP时角色自有资源分配40 MiB（非游戏整机显存）。P30/P31为研发候选，真实深度遮挡、车内、镜面和人物阴影仍待实机验收。
+
 ## 高保真独立角色承载层 / 工程架构、技术决策与实机验收
 
 > 研发记录：2026-12-22。文档描述现有研究原型，不代表官方游戏、游戏开发商、VODKA 或其他上游项目的认可。独立角色资产由使用者自行合法取得；本文不附游戏本体、商业角色模型、第三方贴图、存档或个人凭据。
